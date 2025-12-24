@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/227811765276981083/8d569efb9b8b4508bdb6e16ab2b3f4af/artifacts
+deleted_time: 1766215256743
+end_time: 1766209083387
+entry_point_name: ''
+experiment_id: '227811765276981083'
+lifecycle_stage: deleted
+run_id: 8d569efb9b8b4508bdb6e16ab2b3f4af
+run_name: efficient-squid-788
+run_uuid: 8d569efb9b8b4508bdb6e16ab2b3f4af
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1766209075103
+status: 4
+tags: []
+user_id: hp

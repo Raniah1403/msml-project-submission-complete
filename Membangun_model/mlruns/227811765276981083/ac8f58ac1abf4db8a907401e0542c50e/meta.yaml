@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/227811765276981083/ac8f58ac1abf4db8a907401e0542c50e/artifacts
+deleted_time: 1766215256757
+end_time: 1766208978039
+entry_point_name: ''
+experiment_id: '227811765276981083'
+lifecycle_stage: deleted
+run_id: ac8f58ac1abf4db8a907401e0542c50e
+run_name: handsome-ox-997
+run_uuid: ac8f58ac1abf4db8a907401e0542c50e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1766208971116
+status: 4
+tags: []
+user_id: hp

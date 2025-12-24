@@ -1,0 +1,10 @@
+digest: f704560b
+name: dataset
+profile: '{"num_rows": 2000, "num_elements": 12000}'
+schema: '{"mlflow_colspec": [{"type": "double", "name": "income", "required": true},
+  {"type": "double", "name": "credit_score", "required": true}, {"type": "double",
+  "name": "loan_amount", "required": true}, {"type": "double", "name": "years_employed",
+  "required": true}, {"type": "double", "name": "points", "required": true}, {"type":
+  "long", "name": "loan_approved", "required": true}]}'
+source: '{"uri": "loan_approval_preprocessing.csv"}'
+source_type: local

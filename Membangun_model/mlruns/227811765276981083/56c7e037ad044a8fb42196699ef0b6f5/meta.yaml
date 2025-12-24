@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/227811765276981083/56c7e037ad044a8fb42196699ef0b6f5/artifacts
+deleted_time: 1766215256742
+end_time: 1766211404453
+entry_point_name: ''
+experiment_id: '227811765276981083'
+lifecycle_stage: deleted
+run_id: 56c7e037ad044a8fb42196699ef0b6f5
+run_name: bittersweet-loon-339
+run_uuid: 56c7e037ad044a8fb42196699ef0b6f5
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1766211356743
+status: 4
+tags: []
+user_id: hp
